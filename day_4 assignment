@@ -1,0 +1,89 @@
+# Day 4: Python Conditional and Loop Exercises
+
+## Aim
+To solve five Python programming exercises using conditional statements and loops.
+
+## Objectives
+- Understand if, elif and else statements.
+- Practise for loops.
+- Learn while loops.
+- Solve basic programming problems.
+- Improve logical thinking skills.
+
+## Programs Practised
+
+### Program 1: Even or Odd
+```python
+n = int(input("Enter a number: "))
+
+if n % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+```
+
+### Program 2: Positive or Negative
+```python
+n = int(input("Enter a number: "))
+
+if n > 0:
+    print("Positive")
+elif n < 0:
+    print("Negative")
+else:
+    print("Zero")
+```
+
+### Program 3: Print Numbers from 1 to 10
+```python
+for i in range(1, 11):
+    print(i)
+```
+
+### Program 4: Multiplication Table
+```python
+n = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(n, "x", i, "=", n * i)
+```
+
+### Program 5: Sum of First 10 Numbers
+```python
+total = 0
+
+for i in range(1, 11):
+    total = total + i
+
+print("Total:", total)
+```
+
+## Test Results
+
+| Exercise | Input | Expected Output |
+|---|---|---|
+| Even or Odd | 10 | Even |
+| Positive or Negative | -5 | Negative |
+| Print Numbers | 1 to 10 | 1 to 10 |
+| Multiplication Table | 5 | 5 x 10 = 50 |
+| Sum of Numbers | 1 to 10 | 55 |
+
+## Reflection
+- Learned conditional statements.
+- Practised for loops.
+- Improved problem-solving skills.
+- Understood how loops work in Python.
+
+## Tools Used
+- Python
+- Jupyter Notebook
+- GitHub
+
+## Result
+Successfully completed five Python exercises using conditional statements and loops.
+
+## Evidence
+- Python program screenshots.
+- Program output screenshots.
+- Test results.
+- Learning reflection.

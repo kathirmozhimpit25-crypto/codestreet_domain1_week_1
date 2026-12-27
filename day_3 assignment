@@ -1,0 +1,79 @@
+# Day 3: Python Variables, Data Types and Input/Output
+
+## Aim
+To practise Python variables, data types and input/output operations by developing simple Python programs.
+
+## Topics Covered
+1. Variables
+2. Data Types
+3. User Input
+4. Print Output
+5. Basic Arithmetic Operations
+
+## Programs
+
+### Program 1: Variables
+```python
+name = "Kathir"
+age = 18
+college = "Engineering College"
+
+print("Name:", name)
+print("Age:", age)
+print("College:", college)
+```
+
+### Program 2: Data Types
+```python
+a = 10
+b = 10.5
+c = "Python"
+d = True
+
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+```
+
+### Program 3: User Input
+```python
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+print("My name is", name)
+print("My age is", age)
+```
+
+### Program 4: Addition
+```python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+sum = a + b
+print("Addition:", sum)
+```
+
+### Program 5: Simple Calculator
+```python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Addition:", a+b)
+print("Subtraction:", a-b)
+print("Multiplication:", a*b)
+print("Division:", a/b)
+```
+
+## Expected Learning Outcomes
+- Understand Python variables.
+- Identify different data types.
+- Get input from users.
+- Display output using print().
+- Perform basic arithmetic operations.
+
+## Result
+Successfully completed five Python programs using variables, data types and input/output operations.
+
+## Evidence
+Screenshots of Python programs and their execution outputs.

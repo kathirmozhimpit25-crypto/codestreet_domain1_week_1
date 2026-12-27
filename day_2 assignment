@@ -1,0 +1,61 @@
+# Day 2 – Installation and Environment Verification
+
+## Objective
+To install Python, Jupyter Notebook and Git and verify that they are working correctly.
+
+## 1. Python Installation
+- Downloaded and installed Python.
+- Verified Python installation using Command Prompt.
+- Checked the Python version.
+
+**Command:**
+```cmd
+python --version
+```
+
+## 2. Jupyter Notebook Installation
+- Installed Jupyter Notebook using pip.
+- Opened Jupyter Notebook.
+- Created and executed a Python notebook.
+
+**Command:**
+```cmd
+pip install notebook
+```
+
+To launch:
+```cmd
+jupyter notebook
+```
+
+## 3. Git Installation
+- Downloaded and installed Git.
+- Verified Git installation.
+- Checked the Git version.
+
+**Command:**
+```cmd
+git --version
+```
+
+## 4. Environment Verification
+
+Python test program:
+
+```python
+print("Hello World")
+print("Python installed successfully")
+print("Day 2 completed")
+```
+
+## 5. Result
+Successfully installed Python, Jupyter Notebook and Git. Verified the environment by executing commands and a Python program.
+
+## Evidence
+1. Python version screenshot.
+2. Jupyter Notebook screenshot.
+3. Git version screenshot.
+4. Python program output screenshot.
+
+## Conclusion
+Learned how to install programming tools and verify the Python development environment.
